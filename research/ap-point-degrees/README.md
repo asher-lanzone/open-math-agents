@@ -49,6 +49,8 @@ The [least-period calculation](Periods.md) determines the least possible shifts 
 
 **Correction to Appendix A:** the sharp multiplicity for thirteen-term progressions is 38, whereas the paper's computed table gives 36. See the [witness, finite upper bound, and replay](Sharp.md).
 
+**Beyond the table:** the sharp multiplicity for fifteen-term progressions is [44](Fifteen.md).
+
 [`PeriodicDegree.lean`](PeriodicDegree.lean) proves Conjecture 1 from Observation 1's slot formula. Its `cmax_translate` works for any positive common multiple $L$ and uses the sufficient threshold $N\ge10(h+1)L$. The shorter argument above gives $N\ge2hL$.
 
 [`ConjectureTwo.lean`](ConjectureTwo.lean) states the bound directly for the cardinality of the set of actual progressions. [`Bridge.lean`](Bridge.lean) proves the bijection with the slot count; [`Multiplicity.lean`](Multiplicity.lean) proves the multiplicity bound.
