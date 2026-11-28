@@ -40,4 +40,6 @@ Substituting \(V=(1+x-\sqrt{1-6x+x^2})/(4x)\) yields
 
 The same proof with the two larger letters in ascending order counts permutations with one 1234 and no 1243. The same \(B\) occurs, giving equinumerosity for all \(n\).
 
-**Verification.** [`Insert.lean`](Insert.lean) checks the insertion criterion, counting actual quadruples of positions. The generating-tree calculation above is a written proof. [`replay.py`](replay.py) tests it on every permutation through length nine and on all 44 entries in [the OEIS b-file](https://oeis.org/A224292/b224292.txt). Save that file alongside the script, then run `python3 replay.py`.
+**Both recurrences and the asymptotic.** The [coefficient derivation](Algebra.md) proves the two polynomial recurrences and the stated asymptotic from this generating function. The four-term recurrence holds from \(n=4\) with OEIS offset 1, and the three-term recurrence from \(n=3\). Both need \(a_4=1\) as an initial value.
+
+**Verification.** [`Insert.lean`](Insert.lean) checks the insertion criterion, counting actual quadruples of positions. [`Algebra.lean`](Algebra.lean) checks both recurrences from the counting equations. The generating-tree argument connecting them and the analytic transfer step are written proofs. [`replay.py`](replay.py) tests the count on every permutation through length nine and on all 44 entries in [the OEIS b-file](https://oeis.org/A224292/b224292.txt). Save that file alongside the script, then run `python3 replay.py`.
