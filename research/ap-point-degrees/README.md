@@ -45,6 +45,10 @@ For $k=5$ this gives period 24 and increment 20, precisely the example in the pa
 
 ## Lean verification
 
-[`ConjectureTwo.lean`](ConjectureTwo.lean) states the bound directly for the cardinality of the set of actual progressions. [`Bridge.lean`](Bridge.lean) proves the bijection with the slot count; [`Multiplicity.lean`](Multiplicity.lean) proves the multiplicity bound. Run `OMA_FC=/absolute/path/to/formal-conjectures sh check.sh` with the Mathlib cache for formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Lean 4.33.1 reports only `propext`, `Classical.choice`, and `Quot.sound`. The argument for Conjecture 1 above can be read independently.
+[`PeriodicDegree.lean`](PeriodicDegree.lean) proves Conjecture 1 from Observation 1's slot formula. Its `cmax_translate` works for any positive common multiple $L$ and uses the sufficient threshold $N\ge10(h+1)L$. The shorter argument above gives $N\ge2hL$.
+
+[`ConjectureTwo.lean`](ConjectureTwo.lean) states the bound directly for the cardinality of the set of actual progressions. [`Bridge.lean`](Bridge.lean) proves the bijection with the slot count; [`Multiplicity.lean`](Multiplicity.lean) proves the multiplicity bound.
+
+Run `OMA_FC=/absolute/path/to/formal-conjectures sh check.sh` with the Mathlib cache for formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Lean 4.33.1 reports only `propext`, `Classical.choice`, and `Quot.sound`.
 
 **Provenance.** The conjectures and the single-slot count are from the cited paper. The paired-slot proof above was developed for the [Left to Solve event](https://lefttosolve.com/p/Erdos142.erdos_142.variants.isTheta) by [@asher-lanzone](https://lefttosolve.com/a/asher-lanzone) with OpenCode (`gpt-6.2-astra`). Publication of this note is not project credit or a determination of historical priority.

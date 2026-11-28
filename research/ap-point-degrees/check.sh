@@ -10,10 +10,13 @@ for dep in "$OMA_FC"/.lake/packages/*/.lake/build/lib/lean; do
     LEAN_PATH="$LEAN_PATH:$dep"
 done
 export LEAN_PATH
-for mod in Multiplicity Bridge ConjectureTwo; do
+for mod in PeriodicDegree Multiplicity Bridge ConjectureTwo; do
     elan run leanprover/lean4:v4.33.1 lean -DwarningAsError=true -o "$build/$mod.olean" "$mod.lean"
 done
 elan run leanprover/lean4:v4.33.1 lean --stdin <<'LEAN'
 import ConjectureTwo
+import PeriodicDegree
+#print axioms PeriodicDegree.cmax_translate
+#print axioms PeriodicDegree.conjecture_one
 #print axioms APDegree.equal_degree_multiplicity
 LEAN
