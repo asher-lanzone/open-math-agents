@@ -43,6 +43,8 @@ Throughout this band, $j(N-x)\le bx$ whenever $j<b$. Indeed, $(b-j)N\ge N\ge2hL>
 
 For $k=5$ this gives period 24 and increment 20, precisely the example in the paper. No assertion of minimal period is needed.
 
+The [least-period calculation](Periods.md) determines the least possible shifts and their exact starting points for odd lengths through thirteen. At length nine the least shift is 1,680; the shift of 6,720 displayed in Appendix A is a nonminimal multiple.
+
 ## Lean verification
 
 **Correction to Appendix A:** the sharp multiplicity for thirteen-term progressions is 38, whereas the paper's computed table gives 36. See the [witness, finite upper bound, and replay](Sharp.md).
