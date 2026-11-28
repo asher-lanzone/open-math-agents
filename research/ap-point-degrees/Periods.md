@@ -26,3 +26,5 @@ The first differences are therefore periodic from that threshold with period $2L
 The shift 1,680 gains 1,276. If another positive shift $s$ gains $d$, taking a common multiple of the shifts gives $1680d=1276s$, so $420\mid s$. The only possible least periods smaller than 1,680 are then 420 and 840. Either would make 840 a shift of gain 638.
 
 But $M_9(75600)=57420$ and $M_9(76440)=58057$: the gain there is **637**. Translating both arguments by any multiple of 1,680 preserves that difference. This single witness thus rules out the half-period arbitrarily far out, and also rules out the quarter-period. The discrepancy is about minimality; the printed shift of 6,720 remains valid.
+
+[`NinePeriod.lean`](NinePeriod.lean) checks the 1,680 shift from $N=75600$ and the infinite family of half-shift obstructions in Lean 4.33.1. The earlier onset at interval size 25 and the other table entries use the finite computation above.
