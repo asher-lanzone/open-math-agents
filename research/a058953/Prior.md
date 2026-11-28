@@ -1,0 +1,5 @@
+# A058953 prior work
+
+The [OEIS history](https://oeis.org/history?seq=A058953) credits the conjecture to Naohiro Nomoto in 2001. Sean A. Irvine added the two integers corresponding to 41 and 43 in September 2022. That edit does not state either parity discrepancy. Irvine's [jOEIS implementation](https://github.com/archmageirvine/joeis/blob/master/src/irvine/oeis/a058/A058953.java) tests the two possible differences without testing cubic residuosity. The [OEIS b-file](https://oeis.org/A058953/b058953.txt) ends at the 43 example. The 47 example is not listed there.
+
+Searching for “almost-prime counting function” found Steven Creech, [*A Formula For the Number of \(k\)-almost Primes*](https://arxiv.org/abs/2310.14989) (2023), a prior reference on the general counting problem. The bounded prime-factor enumeration is not claimed as a new mathematical idea. An OpenAlex search combining “almost-primes”, “Nomoto”, and “divisors”, and a MathOverflow search combining “almost-primes”, “number of divisors”, and “cube” found no match. These searches do not establish priority for the disproof.
